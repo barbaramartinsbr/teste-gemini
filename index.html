@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franquia Engenharia de Alta Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f8ff; /* Branco Gelo */
+            color: #0c1c2e; /* Azul Marinho */
+            scroll-behavior: smooth;
+        }
+
+        .section-padding {
+            padding: 6rem 1rem;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #ff8c00, #ffc800);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-cta {
+            @apply bg-gradient-to-r from-orange-500 to-orange-400 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-transform transform hover:scale-105;
+        }
+
+        .icon-box {
+            @apply flex flex-col items-center text-center p-6 rounded-2xl transition-transform duration-300 ease-in-out transform hover:scale-105;
+        }
+
+        .icon-box-dark {
+            background-color: #1e3a5c; /* Azul escuro */
+            color: #f0f8ff; /* Branco Gelo */
+        }
+
+        .faq-item {
+            @apply p-6 border-b border-orange-500 border-opacity-30 last:border-b-0;
+        }
+
+        .faq-question {
+            @apply text-lg font-semibold cursor-pointer flex justify-between items-center;
+        }
+
+        .faq-answer {
+            @apply mt-2 text-[#0c1c2e] max-h-0 overflow-hidden transition-all duration-500 ease-in-out;
+        }
+
+        .faq-answer.show {
+            max-height: 200px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- DOBRA 1: HERO -->
+<section class="min-h-screen flex items-center justify-center text-center section-padding" style="background-image: url('https://placehold.co/1920x1080/0e2439/fff?text=Imagem+de+constru%C3%A7%C3%A3o+de+alto+padr%C3%A3o'); background-size: cover; background-position: center;">
+    <div class="bg-black bg-opacity-70 p-8 md:p-16 rounded-xl shadow-2xl max-w-4xl mx-auto backdrop-blur-sm">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white mb-4">
+            Fature até <span class="gradient-text">R$ 30 mil por mês</span> com a Franquia da Engenharia de Alta Performance
+        </h1>
+        <p class="text-lg md:text-xl text-gray-300 mb-8">
+            Receba método, treinamentos e toda a estrutura necessária para atuar no segmento de gestão de obras de alto padrão — com a chancela de uma marca reconhecida.
+        </p>
+        <a href="https://webforms.pipedrive.com/f/6FCHw2jaV9SihbMXwrHesibe3jiXkSJMojg5sQXIuWWaEDoDPFQ2pd7uyz0sYNMbGb" class="btn-cta">
+            QUERO SABER MAIS
+        </a>
+    </div>
+</section>
+
+<!-- DOBRA 2: OPORTUNIDADE -->
+<section class="section-padding bg-gray-100">
+    <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#0c1c2e]">
+            Abra Seu Negócio de Assessoria em Obras Premium — Com Clientes Prontos Para Atender
+        </h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-left">
+                <p class="text-gray-700 text-lg mb-8">
+                    Com a franquia EAP, você entra no mercado de assessoria e gestão de obras de alto padrão já com demanda real, estrutura validada e suporte total.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg flex items-start p-4 space-x-4">
+                        <i class="fas fa-user-friends text-orange-500 text-2xl mt-1"></i>
+                        <p class="text-md text-[#0c1c2e]">Clientes prontos para você atender</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg flex items-start p-4 space-x-4">
+                        <i class="fas fa-clipboard-check text-orange-500 text-2xl mt-1"></i>
+                        <p class="text-md text-[#0c1c2e]">Metodologia testada em mais de 500 obras</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg flex items-start p-4 space-x-4">
+                        <i class="fas fa-laptop-code text-orange-500 text-2xl mt-1"></i>
+                        <p class="text-md text-[#0c1c2e]">Treinamentos práticos e aplicáveis</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg flex items-start p-4 space-x-4">
+                        <i class="fas fa-chart-line text-orange-500 text-2xl mt-1"></i>
+                        <p class="text-md text-[#0c1c2e]">Modelo financeiro previsível e escalável</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg flex items-start p-4 space-x-4">
+                        <i class="fas fa-money-bill-wave text-orange-500 text-2xl mt-1"></i>
+                        <p class="text-md text-[#0c1c2e]">Segmento de alta rentabilidade</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center hidden md:block">
+                <img src="https://placehold.co/600x400/1e3a5c/fff?text=Imagem+de+projeto+de+alto+padr%C3%A3o" alt="Imagem de um projeto de alto padrão" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 3: DIFERENCIAIS REAIS -->
+<section class="section-padding bg-[#f0f8ff]">
+    <div class="container mx-auto text-center max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-[#0c1c2e]">O Que Só a Franquia EAP Oferece</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-gem text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Metodologia Exclusiva</h3>
+                <p class="text-sm text-gray-300">Validada em centenas de projetos.</p>
+            </div>
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-video text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Treinamentos Ao Vivo</h3>
+                <p class="text-sm text-gray-300">Com especialistas do time EAP.</p>
+            </div>
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-headset text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Retaguarda Completa</h3>
+                <p class="text-sm text-gray-300">Suporte operacional contínuo.</p>
+            </div>
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-briefcase text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Pipeline de Clientes</h3>
+                <p class="text-sm text-gray-300">Entregue para você, pronto para atuar.</p>
+            </div>
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-bullseye text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Escola de Vendas Exclusiva</h3>
+                <p class="text-sm text-gray-300">Treinamento e acompanhamento comercial.</p>
+            </div>
+            <div class="icon-box icon-box-dark">
+                <i class="fas fa-building text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Estrutura Premium</h3>
+                <p class="text-sm text-gray-300">Pronta para operar desde o primeiro dia.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 4: PROVA SOCIAL -->
+<section class="section-padding bg-gray-100">
+    <div class="container mx-auto text-center max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-[#0c1c2e]">Resultados de Verdade</h2>
+        <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-8">
+            Veja como a franquia EAP transformou a realidade dos nossos franqueados, oferecendo crescimento, suporte real e pipeline de clientes.
+        </p>
+        <div class="bg-white rounded-xl p-8 shadow-inner" style="min-height: 300px;">
+            <p class="text-gray-400">Espaço para vídeo, quotes ou depoimentos reais de franqueados.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 5: COMO FUNCIONA -->
+<section class="section-padding bg-[#f0f8ff]">
+    <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#0c1c2e]">Como Funciona a Sua Jornada na Franquia EAP</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-orange-500 text-white font-bold text-xl">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0c1c2e]">Diagnóstico e Onboarding</h3>
+                        <p class="text-gray-700">Análise de perfil e plano de ação para sua região.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-orange-500 text-white font-bold text-xl">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0c1c2e]">Treinamentos Práticos</h3>
+                        <p class="text-gray-700">Acesse 7 módulos exclusivos com especialistas.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-orange-500 text-white font-bold text-xl">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0c1c2e]">Implantação Assistida e Suporte</h3>
+                        <p class="text-gray-700">Retaguarda completa e acompanhamento semanal.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-orange-500 text-white font-bold text-xl">4</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0c1c2e]">Pipeline de Clientes</h3>
+                        <p class="text-gray-700">Comece a operar com oportunidades reais no início.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-orange-500 text-white font-bold text-xl">5</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0c1c2e]">Expansão e Crescimento</h3>
+                        <p class="text-gray-700">Escale sua operação de forma previsível e segura.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center hidden md:block">
+                <img src="https://placehold.co/600x400/1e3a5c/fff?text=Imagem+de+planejamento+e+gest%C3%A3o" alt="Imagem de planejamento e gestão de projetos" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 6: MERCADO E CLIENTES -->
+<section class="section-padding bg-gray-100">
+    <div class="container mx-auto text-center max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-[#0c1c2e]">Mercado Premium</h2>
+        <div class="flex justify-center mb-8">
+            <img src="https://placehold.co/800x450/1e3a5c/fff?text=Imagem+de+arquitetura+moderna+e+luxuosa" alt="Imagem de arquitetura moderna e luxuosa" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+        </div>
+        <p class="text-lg text-gray-700 max-w-4xl mx-auto">
+            Atenda o segmento mais rentável e respeitado da construção civil. Mova projetos de grande porte, amplie seu networking e posicione-se entre os players de referência no setor.
+        </p>
+    </div>
+</section>
+
+<!-- DOBRA 7: MODELO DE RECEITA -->
+<section class="section-padding bg-[#f0f8ff]">
+    <div class="container mx-auto text-center max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-[#0c1c2e]">Como Você Monetiza</h2>
+        <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-12">
+            Com a EAP, você opera com múltiplas fontes de receita: assessoria, consultoria, implantação e serviços recorrentes.
+        </p>
+        <div class="grid md:grid-cols-4 gap-8">
+            <div class="icon-box bg-white shadow-lg">
+                <i class="fas fa-chart-pie text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Assessoria</h3>
+            </div>
+            <div class="icon-box bg-white shadow-lg">
+                <i class="fas fa-user-tie text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Consultoria</h3>
+            </div>
+            <div class="icon-box bg-white shadow-lg">
+                <i class="fas fa-cogs text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Implantação</h3>
+            </div>
+            <div class="icon-box bg-white shadow-lg">
+                <i class="fas fa-infinity text-orange-500 text-5xl mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Recorrentes</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 8: DIFERENCIAIS EXCLUSIVOS -->
+<section class="section-padding bg-gray-100">
+    <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#0c1c2e]">Vantagens Exclusivas EAP</h2>
+        <div class="grid md:grid-cols-2 gap-8 text-lg text-gray-700">
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <i class="fas fa-shield-alt text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Estrutura de retaguarda premium</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-users-cog text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Mentoria e networking semanal</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-school text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Escola de Vendas exclusiva</span>
+                </li>
+            </ul>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <i class="fas fa-sync-alt text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Metodologia em constante atualização</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-funnel-dollar text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Pipeline de clientes pronto</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-headset text-orange-500 mr-4 mt-1 text-xl"></i>
+                    <span>Suporte comercial, técnico e estratégico</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- DOBRA 9: CHAMADA FINAL -->
+<section id="cta-form" class="section-padding bg-gray-100">
+    <div class="container mx-auto text-center max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-[#0c1c2e]">Vagas Limitadas para Novas Regiões</h2>
+        <p class="text-lg text-gray-700 mb-8">
+            Garanta sua chance de atuar no segmento mais valorizado da engenharia, com todo o método, pipeline e suporte da EAP.
+        </p>
+        <a href="https://webforms.pipedrive.com/f/6FCHw2jaV9SihbMXwrHesibe3jiXkSJMojg5sQXIuWWaEDoDPFQ2pd7uyz0sYNMbGb" class="btn-cta">
+            Quero ser franqueado EAP
+        </a>
+    </div>
+</section>
+
+</body>
+</html>
